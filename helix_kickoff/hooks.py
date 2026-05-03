@@ -10,7 +10,7 @@ web_include_css = "/assets/helix_kickoff/css/helix.css"
 app_include_js = "/assets/helix_kickoff/js/helix.js"
 
 website_context = {
-    "favicon": "/assets/helix_kickoff/images/helix-logo-h.png",
+    "favicon": "/assets/helix_kickoff/images/favicon.png",
     "splash_image": "/assets/helix_kickoff/images/helix-logo-h.png",
 }
 
