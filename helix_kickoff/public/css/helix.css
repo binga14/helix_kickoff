@@ -1,0 +1,63 @@
+.navbar-brand img,
+.web-navbar .navbar-brand img {
+    content: url("/assets/helix_kickoff/images/helix-logo.png");
+    height: 90px;
+    max-height: 90px;
+    width: auto !important;
+}
+
+.for-login .page-card-head img.app-logo {
+    content: url("/assets/helix_kickoff/images/helix-logo-h.png") !important;
+    max-height: 90px !important;
+    height: 90px !important;
+    width: auto !important;
+    margin-bottom: 0;
+}
+
+
+/* Login card logo */
+/* .page-card-head img,
+.for-login .page-card-head img {
+    content: url("/assets/helix_kickoff/images/helix-logo-h.png") !important;
+    height: 90px !important;
+    width: auto !important;
+} */
+
+/* Hide footer newsletter if you want */
+.web-footer {
+    display: none !important;
+}
+
+/* Hide Powered by ERPNext */
+/* .powered-by,
+.footer-powered,
+.web-footer .text-muted,
+footer:has(.powered-by) {
+    display: none !important;
+} */
+
+/* Frappe freeze loader */
+.freeze {
+    background: #ffffff !important;
+}
+
+.freeze .freeze-message {
+    font-size: 0 !important;
+}
+
+.freeze .freeze-message::before {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 90px;
+    margin: auto;
+    background-image: url("/assets/helix_kickoff/images/helix-logo-h.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.freeze .spinner-border,
+.freeze .loading-spinner {
+    display: none !important;
+}

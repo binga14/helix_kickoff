@@ -5,6 +5,15 @@ app_description = "Prepare the erp for helix setup"
 app_email = "shuhat2023@gmail.com"
 app_license = "MIT"
 
+app_include_css = "/assets/helix_kickoff/css/helix.css"
+web_include_css = "/assets/helix_kickoff/css/helix.css"
+app_include_js = "/assets/helix_kickoff/js/helix.js"
+
+website_context = {
+    "favicon": "/assets/helix_kickoff/images/helix-logo-h.png",
+    "splash_image": "/assets/helix_kickoff/images/helix-logo-h.png",
+}
+
 # Includes in <head>
 # ------------------
 
