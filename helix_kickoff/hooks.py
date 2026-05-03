@@ -1,7 +1,7 @@
 app_name = "helix_kickoff"
-app_title = "helix_kickoff"
-app_publisher = "helix"
-app_description = "Prepare the erp for helix setup"
+app_title = "Helix"
+app_publisher = "Helix"
+app_description = "Prepare the ERP for Helix setup"
 app_email = "shuhat2023@gmail.com"
 app_license = "MIT"
 
@@ -13,6 +13,9 @@ website_context = {
     "favicon": "/assets/helix_kickoff/images/favicon.png",
     "splash_image": "/assets/helix_kickoff/images/helix-logo-h.png",
 }
+
+after_install = "helix_kickoff.branding.apply_branding"
+after_migrate = ["helix_kickoff.branding.apply_branding"]
 
 # Includes in <head>
 # ------------------
@@ -71,8 +74,6 @@ website_context = {
 # ------------
 
 # before_install = "helix_kickoff.install.before_install"
-# after_install = "helix_kickoff.install.after_install"
-
 # Uninstallation
 # ------------
 
