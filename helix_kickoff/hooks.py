@@ -18,6 +18,7 @@ after_install = [
     "helix_kickoff.branding.apply_branding",
     "helix_kickoff.module_visibility.apply_module_visibility",
     "helix_kickoff.install.apply_default_users_and_roles",
+    "helix_kickoff.seed.seed_demo_data",
 ]
 
 after_migrate = [

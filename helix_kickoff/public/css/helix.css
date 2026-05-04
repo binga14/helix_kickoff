@@ -1,9 +1,10 @@
 .navbar-brand img,
 .web-navbar .navbar-brand img {
     content: url("/assets/helix_kickoff/images/helix-logo.png");
-    height: 90px;
-    max-height: 90px;
+    height: 36px;
+    max-height: 36px;
     width: auto !important;
+    object-fit: contain;
 }
 
 .for-login .page-card-head img.app-logo {
