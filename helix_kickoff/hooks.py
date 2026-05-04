@@ -14,8 +14,17 @@ website_context = {
     "splash_image": "/assets/helix_kickoff/images/helix-logo-h.png",
 }
 
-after_install = "helix_kickoff.branding.apply_branding"
-after_migrate = ["helix_kickoff.branding.apply_branding"]
+after_install = [
+    "helix_kickoff.branding.apply_branding",
+    "helix_kickoff.module_visibility.apply_module_visibility",
+    "helix_kickoff.install.apply_default_users_and_roles",
+]
+
+after_migrate = [
+    "helix_kickoff.branding.apply_branding",
+    "helix_kickoff.module_visibility.apply_module_visibility",
+    "helix_kickoff.install.apply_default_users_and_roles",
+]
 
 # Includes in <head>
 # ------------------
